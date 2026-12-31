@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<title>Slaapkamer vergelijken</title>
+<meta name="claude:search" content="Fotovergelijker voor slaapkamervarianten met bureau en tweepersoonsbed in industriële stijl. Je tikt links of rechts op de foto voor de volgende foto van dezelfde kamer, kijkt 360 graden rond en loopt van plek naar plek, wisselt tussen ochtend, middag en avond, zet twee kamers onder elkaar en maakt een eigen top 3. Betongrijze pagina met koperen accent en grote foto's.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d9d7d2,#1d1c1b);--vlak:light-dark(#c9c6bf,#2a2826);--ink:light-dark(#181716,#efebe5);--zacht:light-dark(#4b4742,#b5aea5);--koper:light-dark(#9a4f2b,#d98a60);--op:light-dark(#fff,#1d1c1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding-bottom:40px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;line-height:1.05;margin:0;font-weight:700}
+header,.k,.rij,#top{padding-inline:16px}
+header{padding-top:16px;padding-bottom:10px}h1{font-size:32px}@media(max-width:430px){h1{font-size:28px}}
+button{font:600 16px/1.2 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--vlak);border:0;border-radius:6px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--koper);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button.k1[aria-pressed=true]{background:var(--koper);color:var(--op)}
+button:disabled{opacity:.35;cursor:default}
+.rij{display:flex;gap:8px;overflow-x:auto;padding-block:5px;scrollbar-width:none}.rij::-webkit-scrollbar{display:none}.rij button{flex:none}
+.nrs{align-items:center}.nrs span{flex:none;font:600 14px/1.15 Barlow,system-ui,sans-serif;color:var(--zacht);max-width:86px}.nrs span:not(:first-child){margin-left:12px}
+.nrs button{min-width:46px;padding:8px 10px;font-size:18px}
+.sch{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#111}
+.sch::-webkit-scrollbar{display:none}
+.beeld{position:relative}.beeld i{position:absolute;top:50%;translate:0 -50%;width:38px;height:38px;border-radius:50%;background:#0009;color:#fff;font:600 24px/35px Barlow,sans-serif;text-align:center;pointer-events:none}
+.beeld i:nth-of-type(1){left:8px}.beeld i:nth-of-type(2){right:8px}
+.beeld p{position:absolute;left:8px;bottom:8px;margin:0;padding:3px 9px;border-radius:4px;background:#000a;color:#fff;font-size:15px;pointer-events:none}
+.sch:focus-visible{outline:3px solid var(--koper);outline-offset:-3px}
+.sch img{flex:0 0 100%;width:100%;aspect-ratio:16/9;object-fit:cover;scroll-snap-align:start;scroll-snap-stop:always;display:block;cursor:pointer}
+.k{display:flex;gap:10px;align-items:center;padding-block:10px}
+.k h2{flex:1;font-size:25px}.k .pijl{width:48px;padding:0;font-size:22px;flex:none}
+.duo{display:grid;gap:14px}
+@media(min-width:900px){.duo.twee{grid-template-columns:1fr 1fr}.duo:not(.twee){max-width:1080px;margin:auto}}
+.pm{padding:0 16px;margin:0;color:var(--zacht)}.twee .pm{display:none}.pm b{color:var(--ink);font-weight:600}
+#top{margin-top:26px;padding-block:24px;background:var(--vlak)}
+#top h2{font-size:28px;margin-bottom:6px}#top p{margin:0 0 12px;color:var(--zacht)}
+#lijst{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#lijst li{display:grid;grid-template-columns:34px 96px 1fr;gap:10px;align-items:center;background:var(--bg);padding:10px;border-radius:6px}
+#lijst .p{font:700 30px "Barlow Semi Condensed",sans-serif;text-align:center}#lijst li:nth-child(-n+3) .p{color:var(--koper)}
+#lijst img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:3px;display:block;cursor:pointer}
+#lijst h3{font-size:19px}#lijst .kn{grid-column:1/-1;display:flex;gap:8px}#lijst .kn button{flex:1;background:var(--vlak)}
+@media(min-width:760px){#lijst li{grid-template-columns:40px 160px 1fr auto}#lijst img{width:160px}#lijst .kn{grid-column:auto}}
+#groot{position:fixed;inset:0;background:#000;border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;overflow:hidden}
+#groot .pan{width:100%;height:100%;overflow:auto}#groot img{display:block;height:100%;width:auto;max-width:none;margin:auto}
+#groot button{position:absolute;right:14px;bottom:18px;background:#fff;color:#111}
+#stand{min-height:1.5em;padding:6px 16px 0;margin:0;color:var(--zacht)}
+#rond{position:fixed;inset:0;background:#111;color:#fff;border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;overflow:hidden}
+#doek{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:0}#doek:active{cursor:grabbing}
+#rond button{background:#1d1c1be0;color:#fff}#rond button[aria-pressed=true]{background:#efebe5;color:#1d1c1b}
+#rond .boven{position:absolute;inset:0 0 auto;display:flex;gap:8px;align-items:center;padding:12px 12px 0;pointer-events:none}#rond .boven>*{pointer-events:auto}
+#rond h2{flex:1;font-size:21px;text-align:center;text-shadow:0 0 8px #000,0 0 3px #000;pointer-events:none}#rond .pijl{width:48px;padding:0;font-size:22px}
+#rond .onder{position:absolute;inset:auto 0 0;padding:0 12px 14px}#rond .rij{padding-inline:0}
+#rhint{position:absolute;inset:auto 0 134px;margin:0;text-align:center;text-shadow:0 0 6px #000,0 0 2px #000;pointer-events:none}
+#rond .punt{position:absolute;left:0;top:0;background:none;padding:0;min-width:64px;display:grid;justify-items:center;gap:3px;font-size:15px;text-shadow:0 0 6px #000,0 0 2px #000}
+#rond .punt::before{content:"";width:36px;height:36px;border-radius:50%;border:3px solid #fff;background:#d98a60d0;box-shadow:0 0 8px #000a}
+button.hoofd{background:var(--koper);color:var(--op)}
+</style></head><body><main>
+<header><h1>Slaapkamer vergelijken</h1></header>
+<div class="rij" id="keuze" role="group" aria-label="Welke varianten"></div>
+<div class="duo" id="duo"></div>
+<p id="stand" role="status"></p>
+<div class="rij" id="zicht" role="group" aria-label="Standpunt"></div>
+<div class="rij" id="opties" role="group" aria-label="Dagdeel en vergelijken"><button data-t="o">Ochtend</button><button data-t="m">Middag</button><button data-t="a">Avond</button><button id="twee">Vergelijk er twee</button></div>
+<section id="top"><h2>Mijn top</h2><p id="uitleg"></p><ol id="lijst"></ol></section>
+</main>
+<dialog id="groot"><div class="pan"><img alt=""></div><button id="dicht">Sluiten</button></dialog>
+<dialog id="rond" aria-label="Rondkijken"><canvas id="doek" tabindex="0" aria-label="Kamer rondom, sleep of gebruik de pijltjes om rond te kijken"></canvas><div id="punten"></div>
+<div class="boven"><button class="pijl" id="rvo" aria-label="Vorige variant">‹</button><h2 id="rnaam"></h2><button class="pijl" id="rvl" aria-label="Volgende variant">›</button></div>
+<p id="rhint" role="status"></p>
+<div class="onder"><div class="rij" id="plek" role="group" aria-label="Waar sta je"></div><div class="rij" role="group" aria-label="Dagdeel"><button data-t="o">Ochtend</button><button data-t="m">Middag</button><button data-t="a">Avond</button><button id="rdicht">Sluiten</button></div></div></dialog>
+<script>
+{
+// kamers die op elkaar lijken staan naast elkaar; laatste veld = groep
+const G=["Bureau op wand A","Gamewand op wand B","Bureau aan het raam"];
+const V=[
+["10","Ruim","beide ramen in zicht, beste plek voor de bureaustoel","kast is maar 37 cm diep",0],
+["1","Doorlopende nis","hele kast 58 diep, goed voor hangkleding","je kijkt tegen de zijkant van de kast",0],
+["2","Kingsize","bed van 180 breed, diepe hangkast boven de pc","minder vloer en verder een ondiepe kast",0],
+["11","Ruime gamewand","ruime doorgang bij de deur (91 cm)","bed staat achter je stoel, ramen spiegelen overdag in de schermen",1],
+["7","Gamewand, niets boven het bed","rustiger dan 3 en de breedste kast","smalle doorgang bij de deur (69 cm), ramen spiegelen overdag in de schermen",1],
+["3","Gamewand","extra kast boven het bed","oogt voller, ramen spiegelen overdag in de schermen",1],
+["6b","Bedstee","knusse nis met je staande latten en een open kast als nachtkastje","oogt voller, ramen spiegelen overdag in de schermen",1],
+["9a","Liftbed omhoog","overdag een zithoek en veel vloer vrij","bed hangt boven je hoofd",1],
+["9b","Liftbed omlaag","zelfde kamer, klaar om te slapen","elke dag op en neer",1],
+["4","Panoramabureau","je zit aan het raam, 103 cm ruimte achter de stoel, pc in een PAX-kast","schermen staan voor de ramen en die kunnen dan niet ver naar binnen open",2]];
+const Z=["Vanuit de gang","In de deur","Binnen, rechtdoor","Binnen, naar het raam","Rolgordijnen dicht","Vanaf het raam naar de muur","Midden in de kamer","Liggend in bed","Achter het bureau","Achterom vanaf de stoel","Van boven","Kabels en stopcontacten"];
+const ZV=Z.map((_,j)=>j);
+// alle foto's van een variant zitten samen in een pakket, zodat bladeren meteen gaat
+const pakken={};
+const pak=(n,w)=>pakken[n+w]??=fetch(`pak/${n}_${w}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(o=>o.map(b=>URL.createObjectURL(new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))],{type:"image/jpeg"})))).catch(e=>{delete pakken[n+w];$("stand").textContent="De foto's laden niet. Controleer je verbinding en probeer het opnieuw.";throw e});
+// foto van variant n, standpunt z, dagdeel w (o, m, a) in een <img> zetten
+const zet=(m,n,z,w)=>{const k=`${n}_${w}_${z}`;if(m.dataset.k===k)return;m.dataset.k=k;if(window.FOTOS){m.src=window.FOTOS[k];return}
+  m.style.opacity=.3;pak(n,w).then(o=>{if(m.dataset.k===k){m.src=o[z];m.style.opacity="";$("stand").textContent=""}}).catch(()=>{if(m.dataset.k===k)delete m.dataset.k})};
+const $=i=>document.getElementById(i),rust=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const S={z:0,t:"m",twee:false,groep:0,a:"10",b:"1",top:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem("slaapkamer")||"{}"))}catch{}
+S.top=S.top.filter(n=>V.some(v=>v[0]===n));if(!ZV.includes(S.z)||"d"in S)S.z=0;delete S.d;if(!"oma".includes(S.t))S.t="m";
+let db=null,klaar=false;
+const bewaar=t=>{try{localStorage.setItem("slaapkamer",JSON.stringify(S))}catch{}if(t&&db&&klaar)db.doc("lijst/mijn").set({top:S.top}).catch(()=>{$("stand").textContent="Je top staat nu alleen op dit toestel."})};
+const naam=n=>V.find(v=>v[0]===n);
+const set=()=>S.groep&&S.top.length?S.top.slice(0,S.groep).map(naam):V;
+const druk=(b,w)=>b.setAttribute("aria-pressed",w);
+// een kamer: vegen of tikken bladert door de foto's van dezelfde variant, de pijlen en nummers eronder wisselen van variant
+function vak(k){
+  const s=document.createElement("section");
+  s.innerHTML=`<div class="beeld"><div class="sch" tabindex="0" role="group" aria-label="Foto's van deze kamer, tik links of rechts"></div><i aria-hidden="true">‹</i><i aria-hidden="true">›</i><p aria-live="polite"></p></div><div class="k"><button class="pijl" aria-label="Vorige variant">‹</button><h2></h2><button class="pijl" aria-label="Volgende variant">›</button></div><div class="rij nrs" role="group" aria-label="Kies een variant"></div><p class="pm"></p><div class="rij"><button class="hoofd">Rondkijken 360°</button><button class="k1"></button><button class="gr">Groter</button></div>`;
+  const q=c=>s.querySelector(c),sch=q(".sch"),[vo,vl]=s.querySelectorAll(".pijl"),nr=q(".nrs"),t=q(".k1");
+  let lijst=[],doel=0;        // doel: foto waar de strook zelf naartoe schuift, null als de vinger stuurt
+  sch.append(...ZV.map(()=>new Image()));
+  const i=()=>Math.max(0,lijst.findIndex(v=>v[0]===S[k])),f=()=>ZV.indexOf(S.z);
+  const laad=()=>[...sch.children].forEach((m,j)=>{const a=Math.abs(j-f());m.alt=`${lijst[i()][0]}. ${lijst[i()][1]}: ${Z[ZV[j]]}`;if(Math.min(a,ZV.length-a)<2)zet(m,S[k],ZV[j],S.t);else{m.removeAttribute("src");delete m.dataset.k}});
+  const toon=glad=>{doel=f();laad();q(".beeld p").textContent=`${f()+1} van ${ZV.length}: ${Z[S.z]}`;sch.scrollTo({left:f()*sch.clientWidth,behavior:glad&&!rust?"smooth":"instant"})};
+  const blader=d=>{const j=(f()+d+ZV.length)%ZV.length;kiesZ(ZV[j],Math.abs(j-f())===1)};
+  const naar=j=>{S[k]=lijst[j][0];bewaar();tekst();toon()};
+  const tekst=()=>{const v=lijst[i()],p=S.top.indexOf(v[0]);q("h2").textContent=`${v[0]}. ${v[1]}`;
+    q(".pm").innerHTML=`<b>Plus:</b> ${v[2]}. <b>Min:</b> ${v[3]}.`;
+    const kn=[...nr.querySelectorAll("button")];kn.forEach((b,j)=>druk(b,j===i()));const b=kn[i()];nr.scrollLeft=b.offsetLeft-nr.offsetLeft-nr.clientWidth/2+b.offsetWidth/2;
+    t.textContent=p<0?"Zet in mijn top":`Staat op ${p+1}, haal eruit`;druk(t,p>=0);vo.disabled=i()===0;vl.disabled=i()===lijst.length-1};
+  for(const e of["pointerdown","touchstart","wheel"])sch.addEventListener(e,()=>{doel=null},{passive:true});
+  sch.addEventListener("scroll",()=>{if(doel!==null){if(Math.abs(sch.scrollLeft-doel*sch.clientWidth)<2)doel=null;return}const j=Math.round(sch.scrollLeft/sch.clientWidth);if(ZV[j]!==undefined&&ZV[j]!==S.z)kiesZ(ZV[j],true,k)});
+  sch.addEventListener("keydown",e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();blader(d)}});
+  sch.onclick=e=>{const g=sch.getBoundingClientRect();blader(e.clientX<g.left+g.width/2?-1:1)};
+  vo.onclick=()=>naar(i()-1);vl.onclick=()=>naar(i()+1);
+  t.onclick=()=>{const n=S[k],p=S.top.indexOf(n);p<0?S.top.push(n):S.top.splice(p,1);bewaar(true);alles()};
+  q(".hoofd").onclick=()=>rondkijken(k);
+  q(".gr").onclick=()=>{const m=$("groot").querySelector("img"),b=sch.children[f()];if(!b.currentSrc)return;m.src=b.src;m.alt=b.alt;$("groot").showModal();const p=m.parentNode;p.scrollLeft=(p.scrollWidth-p.clientWidth)/2};
+  const maat=new ResizeObserver(()=>{doel=f();sch.scrollLeft=f()*sch.clientWidth});maat.observe(sch);
+  return{s,k,toon,laadStil:()=>{laad();q(".beeld p").textContent=`${f()+1} van ${ZV.length}: ${Z[S.z]}`},teken(){lijst=set();if(!lijst.some(v=>v[0]===S[k]))S[k]=(lijst[k==="b"?1:0]||lijst[0])[0];
+    nr.replaceChildren(...lijst.flatMap((v,j)=>{const b=document.createElement("button");b.textContent=v[0];b.setAttribute("aria-label",v[1]);b.onclick=()=>naar(j);if(S.groep||j&&lijst[j-1][4]===v[4])return[b];const g=document.createElement("span");g.textContent=G[v[4]];return[g,b]}));tekst();toon()}};
+}
+// ander standpunt: in beide vakken tegelijk; 'zelf' is het vak waar al met de vinger geveegd is
+function kiesZ(z,glad,zelf){S.z=z;bewaar();for(const v of S.twee?[A,B]:[A])v.k===zelf?v.laadStil():v.toon(glad);knoppen()}
+function knoppen(){const r=$("zicht");[...r.children].forEach((b,j)=>{druk(b,ZV[j]===S.z);if(ZV[j]===S.z)r.scrollLeft=b.offsetLeft-r.offsetLeft-r.clientWidth/2+b.offsetWidth/2})}
+const A=vak("a"),B=vak("b");$("duo").append(A.s,B.s);
+[["Alle varianten",0],["Mijn top 3",3],["Mijn top 2",2]].forEach(([t,n])=>{const b=document.createElement("button");b.textContent=t;b.dataset.n=n;b.onclick=()=>{S.groep=n;bewaar();alles()};$("keuze").append(b)});
+ZV.forEach(j=>{const b=document.createElement("button");b.textContent=Z[j];b.onclick=()=>kiesZ(j);$("zicht").append(b)});
+// ochtend, middag of avond: zelfde knoppen onder de foto en in het rondkijken
+const dagdeel=document.querySelectorAll("[data-t]"),drukT=()=>dagdeel.forEach(b=>druk(b,b.dataset.t===S.t));
+dagdeel.forEach(b=>b.onclick=()=>{S.t=b.dataset.t;bewaar();if(R.open)ga(R.p);else alles()});
+$("twee").onclick=()=>{S.twee=!S.twee;if(S.twee&&S.a===S.b){const l=set();S.b=(l.find(v=>v[0]!==S.a)||l[0])[0]}bewaar();alles()};
+$("dicht").onclick=()=>$("groot").close();
+function top_(){
+  $("uitleg").textContent=S.top.length?"Zet je favoriet bovenaan. Met de knoppen helemaal boven blader je alleen door je top 3 of top 2.":"Nog leeg. Tik bij een kamer op ‘Zet in mijn top’.";
+  $("lijst").replaceChildren(...S.top.map((n,j)=>{const v=naam(n),li=document.createElement("li");
+    li.innerHTML=`<span class="p">${j+1}</span><img alt="Bekijk ${v[1]}"><h3>${n}. ${v[1]}</h3><div class="kn"><button>Omhoog</button><button>Omlaag</button><button>Weg</button></div>`;
+    zet(li.querySelector("img"),n,S.z,S.t);const[o,l,w]=li.querySelectorAll("button"),r=d=>{S.top.splice(j,1);if(d)S.top.splice(j+d,0,n);bewaar(true);alles()};
+    o.disabled=!j;l.disabled=j===S.top.length-1;o.onclick=()=>r(-1);l.onclick=()=>r(1);w.onclick=()=>r(0);
+    li.querySelector("img").onclick=()=>{if(!set().some(q=>q[0]===n))S.groep=0;S.a=n;bewaar();alles();scrollTo({top:0,behavior:rust?"instant":"smooth"})};return li}));
+}
+function alles(){
+  if(S.groep&&!S.top.length)S.groep=0;
+  [...$("keuze").children].forEach(b=>{druk(b,+b.dataset.n===S.groep);b.disabled=+b.dataset.n>0&&S.top.length<2});
+  knoppen();drukT();druk($("twee"),S.twee);
+  B.s.hidden=!S.twee;$("duo").classList.toggle("twee",S.twee);A.teken();if(S.twee){const l=set();if(S.a===S.b&&l.length>1)S.b=l.find(v=>v[0]!==S.a)[0];B.teken()};top_();
+}
+/* Rondkijken: per plek zes beelden van 90 graden in een plaat van 3 bij 2 (+x, -y, -x, +y, boven, onder; kamermaten in meters, z omhoog).
+   Tijdens het lopen worden oude en nieuwe plek op de doos van de kamer geprojecteerd en in elkaar overgevloeid. */
+const P={"1":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,1.8,1.24]},"2":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,1.8,1.24]},"3":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"4":{"midden":[2.5,1.75,1.65],"deur":[3.05,2.62,1.65],"raam":[0.62,1.22,1.65],"bureau":[1.607,0.952,1.24]},"6b":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"7":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"9a":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"9b":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"10":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,2.02,1.24]},"11":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]}};
+const PN={midden:"Midden",deur:"Deur",raam:"Raam",bureau:"Stoel"};
+const R={k:"a",p:"midden",yaw:0,pitch:-.08,fov:1.65,vy:0,vp:0,t:1,van:null,nu:null,bezig:0,open:false};
+const doek=$("doek"),heeft=(n,p)=>!window.PANO||!!window.PANO[`${n}_m_${p}`];
+let gl=null,U={},plaatjes=new Map();
+function start(){
+  gl=doek.getContext("webgl",{antialias:false});if(!gl)return false;
+  const sh=(t,b)=>{const x=gl.createShader(t);gl.shaderSource(x,b);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));return x};
+  const pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,"attribute vec2 q;varying vec2 s;void main(){s=q;gl_Position=vec4(q,0.,1.);}"));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 s;uniform sampler2D ta,tb;uniform vec3 oog,pa,pb,vr,re,om;uniform vec2 h;uniform float t;
+vec3 kant(sampler2D tx,vec3 d){vec3 a=abs(d);vec2 q,c;float m;
+  if(a.x>=a.y&&a.x>=a.z){m=a.x;if(d.x>0.){q=vec2(-d.y,d.z);c=vec2(0.,0.);}else{q=vec2(d.y,d.z);c=vec2(2.,0.);}}
+  else if(a.y>=a.z){m=a.y;if(d.y<0.){q=vec2(-d.x,d.z);c=vec2(1.,0.);}else{q=vec2(d.x,d.z);c=vec2(0.,1.);}}
+  else{m=a.z;if(d.z>0.){q=vec2(-d.y,-d.x);c=vec2(1.,1.);}else{q=vec2(-d.y,d.x);c=vec2(2.,1.);}}
+  q=clamp(vec2(q.x,-q.y)/m*.5+.5,.0007,.9993);return texture2D(tx,(c+q)/vec2(3.,2.)).rgb;}
+void main(){vec3 d=normalize(vr+re*s.x*h.x+om*s.y*h.y);vec3 w=(step(vec3(0.),d)*vec3(3.57,3.32,2.39)-oog)/(d+vec3(1e-6)*(step(vec3(0.),d)*2.-1.));
+  vec3 x=oog+d*min(w.x,min(w.y,w.z));vec3 b=kant(tb,x-pb);gl_FragColor=vec4(t<1.?mix(kant(ta,x-pa),b,smoothstep(.15,.85,t)):b,1.);}`));
+  gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const q=gl.getAttribLocation(pr,"q");gl.enableVertexAttribArray(q);gl.vertexAttribPointer(q,2,gl.FLOAT,false,0,0);
+  for(const u of["ta","tb","oog","pa","pb","vr","re","om","h","t"])U[u]=gl.getUniformLocation(pr,u);
+  gl.uniform1i(U.ta,0);gl.uniform1i(U.tb,1);return true;
+}
+// plaat laden als textuur; hooguit drie tegelijk in het geheugen
+const adres=(n,p,d)=>{const k=`${n}_${d}_${p}`;return window.PANO?window.PANO[k]:`rond/${k}.jpg`};
+function plaat(n,p,d){
+  const a=adres(n,p,d);if(plaatjes.has(a)){const x=plaatjes.get(a);plaatjes.delete(a);plaatjes.set(a,x);return x}
+  const x=new Promise((ok,nee)=>{const m=new Image();m.onload=()=>{const T=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,T);
+    let b=m;const mx=gl.getParameter(gl.MAX_TEXTURE_SIZE);if(m.width>mx){b=document.createElement("canvas");b.width=mx;b.height=mx*2/3|0;b.getContext("2d").drawImage(m,0,0,b.width,b.height)}
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,b);for(const[q,w]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,q,w);ok(T)};
+    m.onerror=()=>{plaatjes.delete(a);nee(Error("laadt niet"))};m.src=a});
+  plaatjes.set(a,x);
+  if(plaatjes.size>3)for(const[o,q]of plaatjes){const e=[R.van?.a,R.nu?.a,a];if(!e.includes(o)){plaatjes.delete(o);q.then(T=>gl.deleteTexture(T),()=>{});break}}
+  return x;
+}
+async function ga(p){
+  const n=S[R.k];if(!heeft(n,p))p="midden";const nr=++R.bezig,d=S.t;R.p=p;rtekst();
+  const h=setTimeout(()=>{if(nr===R.bezig)$("rhint").textContent="Even laden…"},250);
+  try{const T=await plaat(n,p,d);if(nr!==R.bezig||!R.open)return;R.van=R.t<1&&R.van?R.van:R.nu;R.nu={T,a:adres(n,p,d),plek:P[n][p]};R.t=R.van&&!rust?0:1;$("rhint").textContent=R.gesleept?"":window.PANO?"Sleep om rond te kijken":"Sleep om rond te kijken, tik op een stip om te lopen";
+    if(!window.PANO)for(const o of Object.keys(PN))if(o!==p)new Image().src=adres(n,o,d);
+  }catch{if(nr===R.bezig)$("rhint").textContent="Dit beeld laadt niet. Controleer je verbinding en probeer het opnieuw."}finally{clearTimeout(h)}
+}
+function rtekst(){
+  const n=S[R.k],l=set(),i=l.findIndex(v=>v[0]===n);$("rnaam").textContent=`${n}. ${naam(n)[1]}`;$("rvo").disabled=i<=0;$("rvl").disabled=i===l.length-1;
+  drukT();
+  const w=p=>p==="raam"&&n==="4"?"Bed":PN[p];
+  const pl=Object.keys(PN).filter(p=>heeft(n,p));$("plek").hidden=pl.length<2;
+  $("plek").replaceChildren(...pl.map(p=>{const b=document.createElement("button");b.textContent=w(p);druk(b,p===R.p);b.onclick=()=>ga(p);return b}));
+  $("punten").replaceChildren(...pl.filter(p=>p!==R.p).map(p=>{const b=document.createElement("button");b.className="punt";b.textContent=w(p);b.dataset.p=p;b.onclick=()=>ga(p);return b}));
+}
+function rondkijken(k){
+  R.k=k;R.open=true;$("rond").showModal();
+  if(!gl&&!start()){rtekst();$("rhint").textContent="Rondkijken werkt niet op dit toestel.";return}
+  const q=P[S[k]];R.yaw=Math.atan2(q.bureau[1]-q.midden[1],q.bureau[0]-q.midden[0]);R.pitch=-.12;R.fov=1.85;R.van=R.nu=null;R.t=1;R.vy=R.vp=0;ga("midden");R.tijd=0;requestAnimationFrame(beeld);
+}
+function beeld(nu){
+  if(!R.open)return;const dt=Math.min(.05,R.tijd?(nu-R.tijd)/1000:0);R.tijd=nu;requestAnimationFrame(beeld);if(!R.nu)return;
+  const b=doek.clientWidth,h=doek.clientHeight,s=Math.min(devicePixelRatio||1,2);if(doek.width!==(b*s|0)||doek.height!==(h*s|0)){doek.width=b*s|0;doek.height=h*s|0}
+  if(!wijs.size){R.yaw+=R.vy*dt;R.pitch+=R.vp*dt;const r=Math.exp(-5*dt);R.vy*=r;R.vp*=r}
+  R.pitch=Math.max(-1.45,Math.min(1.45,R.pitch));if(R.t<1)R.t=Math.min(1,R.t+dt/.9);
+  const e=R.t*R.t*(3-2*R.t),pb=R.nu.plek,pa=R.van?R.van.plek:pb,oog=pb.map((q,i)=>pa[i]+(q-pa[i])*e);if(R.t===1)R.van=null;
+  const cy=Math.cos(R.yaw),sy=Math.sin(R.yaw),cp=Math.cos(R.pitch),sp=Math.sin(R.pitch);
+  const vr=[cy*cp,sy*cp,sp],re=[sy,-cy,0],om=[-cy*sp,-sy*sp,cp],g=Math.tan(R.fov/2),hx=b>h?g:g*b/h,hy=b>h?g*h/b:g;
+  gl.viewport(0,0,doek.width,doek.height);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,(R.van||R.nu).T);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,R.nu.T);
+  gl.uniform3fv(U.oog,oog);gl.uniform3fv(U.pa,pa);gl.uniform3fv(U.pb,pb);gl.uniform3fv(U.vr,vr);gl.uniform3fv(U.re,re);gl.uniform3fv(U.om,om);gl.uniform2f(U.h,hx,hy);gl.uniform1f(U.t,R.t);gl.drawArrays(gl.TRIANGLES,0,3);
+  for(const q of $("punten").children){const d=P[S[R.k]][q.dataset.p].map((w,i)=>(i===2?.95:w)-oog[i]),z=d[0]*vr[0]+d[1]*vr[1]+d[2]*vr[2],x=(d[0]*re[0]+d[1]*re[1])/z/hx,y=(d[0]*om[0]+d[1]*om[1]+d[2]*om[2])/z/hy;
+    const uit=z<.15||Math.abs(x)>1.1||Math.abs(y)>1.1||R.t<1;q.style.visibility=uit?"hidden":"visible";if(!uit)q.style.transform=`translate(${(x+1)/2*b}px,${(1-y)/2*h}px) translate(-50%,-50%)`}
+}
+const wijs=new Map();let knijp=0;
+doek.addEventListener("pointerdown",e=>{doek.setPointerCapture(e.pointerId);wijs.set(e.pointerId,[e.clientX,e.clientY,e.timeStamp]);R.vy=R.vp=0;knijp=0});
+doek.addEventListener("pointermove",e=>{const o=wijs.get(e.pointerId);if(!o)return;const p=[e.clientX,e.clientY,e.timeStamp];wijs.set(e.pointerId,p);
+  if(wijs.size===2){const[a,b]=[...wijs.values()],l=Math.hypot(a[0]-b[0],a[1]-b[1]);if(knijp)zoom(knijp/l);knijp=l;return}
+  const g=2*Math.tan(R.fov/2)/Math.max(doek.clientWidth,doek.clientHeight),dx=(p[0]-o[0])*g,dy=(p[1]-o[1])*g,t=Math.max(.004,(p[2]-o[2])/1000);
+  R.yaw+=dx;R.pitch+=dy;if(!rust){R.vy=.6*R.vy+.4*dx/t;R.vp=.6*R.vp+.4*dy/t}if(!R.gesleept){R.gesleept=true;$("rhint").textContent=""}});
+const los=e=>{const o=wijs.get(e.pointerId);if(o&&e.timeStamp-o[2]>80)R.vy=R.vp=0;wijs.delete(e.pointerId);knijp=0};
+doek.addEventListener("pointerup",los);doek.addEventListener("pointercancel",los);
+const zoom=f=>{R.fov=Math.max(.7,Math.min(2,R.fov*f))};
+doek.addEventListener("wheel",e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.001))},{passive:false});
+doek.addEventListener("keydown",e=>{const d={ArrowLeft:[.15,0],ArrowRight:[-.15,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];if(d){e.preventDefault();R.yaw+=d[0];R.pitch+=d[1]}else if(e.key==="+")zoom(.9);else if(e.key==="-")zoom(1.1)});
+doek.addEventListener("webglcontextlost",e=>{e.preventDefault();gl=null;plaatjes.clear();$("rond").close()});
+const buur=d=>{const l=set(),v=l[l.findIndex(q=>q[0]===S[R.k])+d];if(v){S[R.k]=v[0];bewaar();ga(R.p)}};
+$("rvo").onclick=()=>buur(-1);$("rvl").onclick=()=>buur(1);
+$("rdicht").onclick=()=>$("rond").close();$("rond").addEventListener("close",()=>{R.open=false;R.bezig++;wijs.clear();alles()});
+alles();
+if(window.claude?.use)claude.use("db").then(d=>{if(!d)return;db=d;d.doc("lijst/mijn").onSnapshot(s=>{if(s.metadata?.fromCache)return;const eerst=!klaar;klaar=true;
+  if(s.exists){const t=(s.data().top||[]).filter(n=>V.some(v=>v[0]===n));if(t.join()!==S.top.join()){S.top=t;bewaar();alles()}}else if(eerst&&S.top.length)bewaar(true)},()=>{})}).catch(()=>{});
+}
+</script></body></html>
