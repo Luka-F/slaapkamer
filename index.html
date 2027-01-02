@@ -76,13 +76,13 @@ const G=["Bureau op wand A","Gamewand op wand B","Bureau aan het raam"];
 const V=[
 ["10","Ruim","beide ramen in zicht, beste plek voor de bureaustoel","kast is maar 37 cm diep",0],
 ["1","Doorlopende nis","hele kast 58 diep, goed voor hangkleding","je kijkt tegen de zijkant van de kast",0],
-["2","Kingsize","bed van 180 breed, diepe hangkast boven de pc","minder vloer en verder een ondiepe kast",0],
+
 ["11","Ruime gamewand","ruime doorgang bij de deur (91 cm)","bed staat achter je stoel, ramen spiegelen overdag in de schermen",1],
 ["7","Gamewand, niets boven het bed","rustiger dan 3 en de breedste kast","smalle doorgang bij de deur (69 cm), ramen spiegelen overdag in de schermen",1],
 ["3","Gamewand","extra kast boven het bed","oogt voller, ramen spiegelen overdag in de schermen",1],
 ["6b","Bedstee","knusse nis met je staande latten en een open kast als nachtkastje","oogt voller, ramen spiegelen overdag in de schermen",1],
-["9a","Liftbed omhoog","overdag een zithoek en veel vloer vrij","bed hangt boven je hoofd",1],
-["9b","Liftbed omlaag","zelfde kamer, klaar om te slapen","elke dag op en neer",1],
+
+
 ["4","Panoramabureau","je zit aan het raam, 103 cm ruimte achter de stoel, pc in een PAX-kast","schermen staan voor de ramen en die kunnen dan niet ver naar binnen open",2]];
 const Z=["Vanuit de gang","In de deur","Binnen, rechtdoor","Binnen, naar het raam","Rolgordijnen dicht","Vanaf het raam naar de muur","Midden in de kamer","Liggend in bed","Achter het bureau","Achterom vanaf de stoel","Van boven","Kabels en stopcontacten"];
 const ZV=Z.map((_,j)=>j);
@@ -156,7 +156,7 @@ function alles(){
 }
 /* Rondkijken: per plek zes beelden van 90 graden in een plaat van 3 bij 2 (+x, -y, -x, +y, boven, onder; kamermaten in meters, z omhoog).
    Tijdens het lopen worden oude en nieuwe plek op de doos van de kamer geprojecteerd en in elkaar overgevloeid. */
-const P={"1":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,1.8,1.24]},"2":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,1.8,1.24]},"3":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"4":{"midden":[2.5,1.75,1.65],"deur":[3.05,2.62,1.65],"raam":[0.62,1.22,1.65],"bureau":[1.607,0.952,1.24]},"6b":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"7":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"9a":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"9b":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"10":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,2.02,1.24]},"11":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]}};
+const P={"1":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,1.8,1.24]},"3":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"4":{"midden":[2.5,1.75,1.65],"deur":[3.05,2.62,1.65],"raam":[0.62,1.22,1.65],"bureau":[1.607,0.952,1.24]},"6b":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"7":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]},"10":{"midden":[1.85,2.42,1.65],"deur":[3.05,2.55,1.65],"raam":[1.12,0.55,1.65],"bureau":[0.972,2.02,1.24]},"11":{"midden":[2.35,1.97,1.65],"deur":[3.1,2.62,1.65],"raam":[2.5,0.45,1.65],"bureau":[1.59,2.348,1.24]}};
 const PN={midden:"Midden",deur:"Deur",raam:"Raam",bureau:"Stoel"};
 const R={k:"a",p:"midden",yaw:0,pitch:-.08,fov:1.65,vy:0,vp:0,t:1,van:null,nu:null,bezig:0,open:false};
 const doek=$("doek"),heeft=(n,p)=>!window.PANO||!!window.PANO[`${n}_m_${p}`];
